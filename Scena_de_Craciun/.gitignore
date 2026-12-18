@@ -1,0 +1,12 @@
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.vcxproj.user
+*.ipch
+*.sdf
+*.opensdf
+*.obj
+*.pdb
+*.ilk
